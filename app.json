@@ -1,0 +1,2 @@
+{ "expo": { "name": "FieldCheck", "slug": "fieldcheck", "version": "1.0.0", "orientation": "portrait",
+  "android": { "package": "dev.achich.fieldcheck" }, "ios": { "bundleIdentifier": "dev.achich.fieldcheck" } } }
